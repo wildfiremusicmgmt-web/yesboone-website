@@ -320,4 +320,13 @@ const ph=document.createElement('div');ph.style.cssText='position:absolute;left:
   sc.onerror=function(){sc.remove()};document.head.appendChild(sc);
 })();
 </script>
-<script src="/videos-live.js" defer></script></body></html>
+<script src="/videos-live.js" defer></script>
+<script>
+window.addEventListener('load', () => {
+  if (location.hash === '#k7x2q9') {
+    document.getElementById('secretPage')?.classList.add('revealed');
+    history.replaceState(null, '', location.pathname);
+  }
+});
+</script>
+</body></html>
